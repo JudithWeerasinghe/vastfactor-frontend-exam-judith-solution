@@ -52,11 +52,20 @@ const Home = () => {
   const filteredProducts = filterAndSortProducts();
 
   return (
-    <div>
+    <div className="home-page">
       <Navbar />
+      <section className="hero-banner">
+       <div className="hero-content">
+        <h1>Discover Premium Tech</h1>
+        <p>Best Seller. Up to 40% off this week</p>
+        <button className="hero-cta">Shop Now</button>
+       </div>
+      </section>
+
       <div className="home-container">
         <div className="home-header">
           <h1>Products ({filteredProducts.length})</h1>
+          <div className="search-bar"></div>
           <div className="view-controls">
             <button 
               className={viewMode === 'grid' ? 'active' : ''} 

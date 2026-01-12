@@ -24,35 +24,46 @@ const Login = () => {
   };
 
   return (
+    <div className="login-page">
     <div className="login-container">
-      <div className="login-box">
-        <h2>Login</h2>
-        <form onSubmit={handleSubmit}>
-          <div className="form-group">
-            <label>Email:</label>
+      <div className="login-card">
+        <div className="login-header">
+          <h1>Welcome back</h1>
+          <p>Sign in to access your dashboard</p>
+        </div>
+        
+        <form onSubmit={handleSubmit} className="login-form">
+          <div className="form-floating-group">
+            <label htmlFor="email">Email address</label>
             <input
               type="email"
+              id ="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              placeholder=" "
               required
             />
+            
           </div>
-          <div className="form-group">
-            <label>Password:</label>
+          <div className="form-floating-group">
+            <label htmlFor="password">Password</label>
             <input
               type="password"
+              id="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
+              placeholder=" "
               required
             />
           </div>
           {error && <div className="error-message">{error}</div>}
-          <button type="submit">Login</button>
+          <button type="submit" className="login-button">Login</button>
         </form>
         <div className="login-hint">
           <p>Use: admin@vastfactor.io / admin123</p>
         </div>
       </div>
+    </div>
     </div>
   );
 };

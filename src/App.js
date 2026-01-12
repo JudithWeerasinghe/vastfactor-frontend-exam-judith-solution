@@ -12,6 +12,7 @@ import ProtectedRoute from './components/ProtectedRoute';
 
 function App() {
   return (
+    
     <AuthProvider>
       <CartProvider>
         <Router>
@@ -27,6 +28,7 @@ function App() {
         </Router>
       </CartProvider>
     </AuthProvider>
+    
   );
 }
 

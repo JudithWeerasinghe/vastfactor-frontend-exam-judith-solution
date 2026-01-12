@@ -6,6 +6,7 @@ const FilterSidebar = ({ categories, selectedCategory, onCategoryChange, priceRa
     <div className="filter-sidebar">
       <div className="filter-section">
         <h3>Categories</h3>
+        <div classname ="category-list">
         {categories.map(category => (
           <label key={category} className="filter-option">
             <input
@@ -18,6 +19,7 @@ const FilterSidebar = ({ categories, selectedCategory, onCategoryChange, priceRa
             {category}
           </label>
         ))}
+        </div>
       </div>
 
       <div className="filter-section">

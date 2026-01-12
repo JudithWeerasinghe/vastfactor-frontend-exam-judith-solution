@@ -1,8 +1,14 @@
 .filter-sidebar {
   background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
   border: 1px solid #ddd;
-  padding: 20px;
-  width: 250px;
+  padding: 1.75rem;
+  width: 280px;
+  min-width: 260px;
+  height: fit-content;
+  position: sticky;
+  top: 100px;
 }
 
 .filter-section {
@@ -18,16 +24,46 @@
 .filter-section h3 {
   margin-bottom: 15px;
   font-size: 16px;
+  font-weight: 600;
+  columns: #0f172a;
+  margin-bottom: 1rem;
+  letter-spacing: -0.01rem;
+}
+
+.category-list{
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+
 }
 
 .filter-option {
-  display: block;
+  display: flex;
+  align-items: center;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
   margin-bottom: 10px;
   cursor: pointer;
 }
 
-.filter-option input {
+.filter-option:hover {
+  background: #f1f5f9;
+}
+
+.filter-option input [type="radio"]{
   margin-right: 8px;
+  accent-color: #2563eb;
+  width: 18px;
+  height: 18px;
+}
+
+.filter-option span {
+  color: #334155;
+  font-size: 0.95rem;
+  font-weight: 500;
 }
 
 .price-inputs {
@@ -37,9 +73,25 @@
 }
 
 .price-inputs input {
-  width: 80px;
-  padding: 5px;
+  width: 100%;
+  max-width: 110px;
+  padding: 0.7rem 1rem;
   border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.price-inputs input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.price-inputs .seperator {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  font-weight: 500;
 }
 
 .price-inputs span {
@@ -48,7 +100,16 @@
 
 .filter-section select {
   width: 100%;
-  padding: 8px;
+  padding: 0.85rem 1rem;
   border: 1px solid #ccc;
-  font-size: 14px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background:white;
+  color: #334155;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%236b7280' d='M6 8.5L1 3.5h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  transition: all 0.2s ease;
 }

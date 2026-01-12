@@ -40,10 +40,10 @@ const Cart = () => {
   const total = subtotal + shipping + tax - discountAmount;
 
   return (
-    <div>
+    <div className="cart-type">
       <Navbar />
       <div className="cart-container">
-        <h1>Shopping Cart</h1>
+        <h1 className="page-title">Shopping Cart</h1>
         {cartItems.length === 0 ? (
           <div className="empty-cart-container">
             <div className="empty-cart-icon">🛒</div>
@@ -71,7 +71,7 @@ const Cart = () => {
                     <tr key={item.id}>
                       <td>
                         <div className="cart-item-info">
-                          <img src={item.image} alt={item.name} />
+                          <img src={item.image} alt={item.name} className="item-image animate-zoom"/>
                           <div>
                             <h3>{item.name}</h3>
                             <p className="item-category">{item.category}</p>
@@ -84,9 +84,9 @@ const Cart = () => {
                       <td className="item-price">${item.price.toFixed(2)}</td>
                       <td>
                         <div className="quantity-controls">
-                          <button onClick={() => handleDecrement(item)}>-</button>
+                          <button onClick={() => handleDecrement(item)} className="qty-btn">-</button>
                           <span>{item.quantity}</span>
-                          <button onClick={() => handleIncrement(item)}>+</button>
+                          <button onClick={() => handleIncrement(item)} className="qty-btn">+</button>
                         </div>
                       </td>
                       <td className="item-total">${(item.price * item.quantity).toFixed(2)}</td>

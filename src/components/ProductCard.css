@@ -1,11 +1,34 @@
 .product-card {
   background-color: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow:0 10px 30px rgba(0, 0, 0, 0.08) ;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64,1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
   border: 1px solid #ddd;
   padding: 15px;
   text-align: center;
   width: 220px;
   position: relative;
 }
+.product-card:hover {
+  transform: translate(-12px);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.16);
+}
+.image-container{
+
+  position: relative;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+}
+
+.product-card:hover .product-image{
+  transform: scale (1.08);
+}
+
+
 
 .product-badge {
   position: absolute;
@@ -13,23 +36,25 @@
   right: 10px;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 8px;
 }
 
 .badge {
   padding: 4px 8px;
   font-size: 11px;
   font-weight: bold;
-  border-radius: 3px;
+  border-radius: 8px;
+  color: white;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
 }
 
 .badge.low-stock {
-  background-color: #f0ad4e;
+  background-color: #f59e0b;
   color: white;
 }
 
 .badge.best-seller {
-  background-color: #5cb85c;
+  background-color: #10b981;
   color: white;
 }
 
@@ -61,21 +86,21 @@
 
 .star {
   color: #ddd;
-  font-size: 16px;
+  font-size: 1.15rem;
 }
 
 .star.filled {
-  color: #f39c12;
+  color: #f59e0b;
 }
 
 .star.half {
-  color: #f39c12;
+  color: #f59e0b;
 }
 
 .rating-value {
   margin-left: 5px;
   font-size: 14px;
-  color: #666;
+  color: #64748b;
 }
 
 .product-footer {
@@ -99,7 +124,7 @@
 }
 
 .product-card button {
-  background-color: #5cb85c;
+  background-color: #2563eb;
   color: white;
   border: none;
   padding: 10px 20px;
@@ -109,10 +134,22 @@
 }
 
 .product-card button:hover:not(:disabled) {
-  background-color: #4cae4c;
+  background-color: #0e43b5;
 }
 
 .product-card button:disabled {
   background-color: #ccc;
   cursor: not-allowed;
+}
+
+.add-to-cart-btn{
+  background: #2563eb;
+  columns: white;
+  border: none;
+  padding: 0.95rem;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
